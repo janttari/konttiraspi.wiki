@@ -7,4 +7,5 @@
 ## Muista muokata!
 
 mesh_type="server"       #client|server| *MC *MG
+
 mesh_ip=192.168.234.1    #Tämän laitteen mesh ip, **käytännössä aina 192.168.234.1!**
